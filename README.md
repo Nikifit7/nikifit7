@@ -8,14 +8,14 @@
 <!-- PREMIUM ANIMATED HEADER - MULTI-COLOR GRADIENT (SEM PISCA-PISCA) -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,30:FF8C00,60:00FF88,100:8B00FF&height=260&section=header&text=MONIQUE%20NAVARRO&fontSize=52&fontAlignY=35&fontColor=ffffff&desc=✨%20EdTech%20•%20ESG%20•%20Sustainability%20•%20Agro%20Operations%20✨&descSize=18&descAlignY=62" width="100%" alt="Header Monique Navarro" />
 
-<!-- RAINBOW DIVIDER -->
-<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=20&duration=1&pause=1&color=FF6B6B&center=true&vCenter=true&width=900&height=10&lines=━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" alt="Divider" />
+<!-- DIVISOR ESTÁTICO - SEM PISCA -->
+<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=20&duration=9999&pause=9999&color=FF6B6B&center=true&vCenter=true&width=900&height=10&lines=━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" alt="Divider" />
 
-<!-- DYNAMIC TYPING EFFECT - MULTI-COLOR -->
+<!-- DYNAMIC TYPING EFFECT - MULTI-COLOR (MANTIDO) -->
 <img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=800&size=26&duration=2800&pause=800&color=FF6B6B&center=true&vCenter=true&width=1000&height=60&lines=🎓+14+Years+Dedicated+to+Education+%26+EdTech;🏭+3+Years+at+Natura:+TPM+Pilot+Team+(Record-Breaking);🌾+7+Years+Leading+Agro-Operations+in+Remote+Locations;🌿+Connecting+Technology,+Industry+%26+ESG+Sustainability;🚀+Innovation+•+Resilience+•+Impact" alt="Typing SVG" />
 
-<!-- ANIMATED RAINBOW DIVIDER -->
-<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=16&duration=1&pause=1&color=FFD700&center=true&vCenter=true&width=900&height=10&lines=━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" alt="Divider" />
+<!-- DIVISOR ESTÁTICO - SEM PISCA -->
+<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=16&duration=9999&pause=9999&color=FFD700&center=true&vCenter=true&width=900&height=10&lines=━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" alt="Divider" />
 
 <br>
 
@@ -40,8 +40,8 @@
   </a>
 </p>
 
-<!-- ANIMATED GLOW DIVIDER -->
-<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=16&duration=1&pause=1&color=FF6B6B&center=true&vCenter=true&width=900&height=10&lines=✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦" alt="Divider" />
+<!-- DIVISOR ESTÁTICO - SEM PISCA -->
+<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=16&duration=9999&pause=9999&color=FF6B6B&center=true&vCenter=true&width=900&height=10&lines=✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦" alt="Divider" />
 
 ---
 
@@ -91,8 +91,8 @@
   </tr>
 </table>
 
-<!-- SPARKLE DIVIDER -->
-<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=18&duration=1&pause=1&color=FFD93D&center=true&vCenter=true&width=900&height=15&lines=✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧" alt="Divider" />
+<!-- DIVISOR ESTÁTICO - SEM PISCA -->
+<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=18&duration=9999&pause=9999&color=FFD93D&center=true&vCenter=true&width=900&height=15&lines=✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧+✧" alt="Divider" />
 
 ---
 
@@ -130,8 +130,8 @@
 
 </div>
 
-<!-- 🌟 STARRY DIVIDER -->
-<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=18&duration=1&pause=1&color=6BCB77&center=true&vCenter=true&width=900&height=15&lines=✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦" alt="Divider" />
+<!-- DIVISOR ESTÁTICO - SEM PISCA -->
+<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=18&duration=9999&pause=9999&color=6BCB77&center=true&vCenter=true&width=900&height=15&lines=✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦+✦" alt="Divider" />
 
 ---
 
@@ -146,8 +146,8 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nikifit7&theme=radical&background=0D1117&ring=FF6B6B&fire=FFD93D&currStreakLabel=6BCB77&sideLabels=4D96FF&border=4D96FF&border_radius=15" />
 </p>
 
-<!-- WAVY DIVIDER -->
-<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=18&duration=1&pause=1&color=4D96FF&center=true&vCenter=true&width=900&height=15&lines=~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~" alt="Divider" />
+<!-- DIVISOR ESTÁTICO - SEM PISCA -->
+<img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=18&duration=9999&pause=9999&color=4D96FF&center=true&vCenter=true&width=900&height=15&lines=~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~+~" alt="Divider" />
 
 ---
 
@@ -157,7 +157,7 @@
   <img src="https://github.com/platane/snk/raw/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake Game Animation" />
 </p>
 
-<!-- GLOWING TEXT -->
+<!-- TYPING EFFECT RODAPÉ - MANTIDO COM ANIMAÇÃO SUAVE -->
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=700&size=18&duration=3000&pause=1000&color=FF6B6B&center=true&vCenter=true&width=800&height=35&lines=🌱+Continuous+Learning+•+ESG+%26+Sustainability+•+Educational+Innovation;🚀+Technology+%2B+Nature+%3D+Sustainable+Future;💡+Building+the+Future+Through+Education+%26+Innovation" alt="Footer Typing" />
 </p>
