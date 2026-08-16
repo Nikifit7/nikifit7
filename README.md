@@ -5,16 +5,16 @@
 
 <div align="center">
 
-<!-- PREMIUM ANIMATED HEADER - MULTI-COLOR GRADIENT (SEM PISCA-PISCA) -->
+<!--  ANIMATED HEADER - MULTI-COLOR GRADIENT -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,30:FF8C00,60:00FF88,100:8B00FF&height=260&section=header&text=MONIQUE%20NAVARRO&fontSize=52&fontAlignY=35&fontColor=ffffff&desc=✨%20EdTech%20•%20ESG%20•%20Sustainability%20•%20Agro%20Operations%20✨&descSize=18&descAlignY=62" width="100%" alt="Header Monique Navarro" />
 
-<!-- DIVISOR ESTÁTICO - SEM PISCA -->
+<!-- DIVISOR ESTÁTICO -  -->
 <img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=20&duration=9999&pause=9999&color=FF6B6B&center=true&vCenter=true&width=900&height=10&lines=━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" alt="Divider" />
 
 <!-- DYNAMIC TYPING EFFECT - MULTI-COLOR (MANTIDO) -->
 <img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=800&size=26&duration=2800&pause=800&color=FF6B6B&center=true&vCenter=true&width=1000&height=60&lines=🎓+14+Years+Dedicated+to+Education+%26+EdTech;🏭+3+Years+at+Natura:+TPM+Pilot+Team+(Record-Breaking);🌾+7+Years+Leading+Agro-Operations+in+Remote+Locations;🌿+Connecting+Technology,+Industry+%26+ESG+Sustainability;🚀+Innovation+•+Resilience+•+Impact" alt="Typing SVG" />
 
-<!-- DIVISOR ESTÁTICO - SEM PISCA -->
+<!-- DIVISOR ESTÁTICO -  -->
 <img src="https://readme-typing-svg.herokuapp.com/?font=Orbitron&weight=900&size=16&duration=9999&pause=9999&color=FFD700&center=true&vCenter=true&width=900&height=10&lines=━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" alt="Divider" />
 
 <br>
@@ -45,11 +45,11 @@
 
 ---
 
-## ⚡ High-Impact Track Record
+About me
 
 <div align="left">
 
-> *"Connecting industrial precision, rural resilience, and the transformative power of education into sustainable, technology-driven solutions."*
+> *Solid hands-on background in industrial processes and agribusiness, now powered by continuous technical learning. Focused on developing technology and educational solutions that translate complex operational challenges into sustainable efficiency."*
 
 </div>
 
@@ -110,7 +110,7 @@
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white&labelColor=1a1a2e" />
 </p>
 
-### 📊 Applied Data Analytics
+### 📊 Applied Data Analytics Basic
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white&labelColor=1a1a2e" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white&labelColor=1a1a2e" />
@@ -119,7 +119,7 @@
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white&labelColor=1a1a2e" />
 </p>
 
-### 🌿 IT/OT Integration, ESG & Smart Systems
+### 🌿 IT/OT Integration, ESG & Smart Systems Basic
 <p>
   <img src="https://img.shields.io/badge/IoT%20Concepts-FF6B6B?style=for-the-badge&logo=internetofthings&logoColor=white&labelColor=1a1a2e" />
   <img src="https://img.shields.io/badge/MQTT%20%7C%20Modbus-660066?style=for-the-badge&logo=mqtt&logoColor=white&labelColor=1a1a2e" />
