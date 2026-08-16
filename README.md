@@ -1,6 +1,6 @@
 <!--
   README.md - Monique Navarro
-  Full Stack Developer | Green Tech | ESG | OT/IT Integration
+  Software Developer | Green Tech | ESG | 
 -->
 
 <p align="center">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <i>✨ Bridging IT, OT, and ESG for a sustainable future ✨</i>
+  <i>✨ Bridging IT, ESG for a sustainable future ✨</i>
 </p>
 
 <br>
@@ -45,9 +45,7 @@
 
 <img align="right" width="250" src="https://media.giphy.com/media/L1R1tvI9svkIWwp45Y/giphy.gif" />
 
-**Monique Navarro** — I live between the **IT/OT** world and **ESG**, bridging data, software engineering, and sustainability.
-
-💡 **Full Stack Developer** passionate about code, sustainability, and process optimization.
+**Monique Navarro** — Growing Full Stack Developer, and Edtech.
 
 ### 🎯 Background:
 - 🌿 Environmental Manager
@@ -57,11 +55,11 @@
 - 🏭 Industrial experience with Lean Manufacturing, TPM, Kanban & 5S
 
 ### 🚀 What drives me:
-- 🔧 Building systems that optimize industrial processes
+- 🔧 Building Educational projects.
 - 🌍 Applying technology for sustainability and ESG
 - 📊 Data-driven solutions with Python & Pandas
-- 🤖 IoT, MQTT, and Modbus for industrial automation
-- 💚 Clean code and innovative tech for a better world
+- 🤖 Learning more about IoT, MQTT, and Modbus for industrial automation
+- 💚 Green tech and innovation.
 
 ---
 
@@ -78,7 +76,7 @@
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white&labelColor=0A0A1A&color=777BB4" />
 </p>
 
-### Data & Analytics
+### Data & Analytics basic
 <p align="left">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white&labelColor=0A0A1A&color=150458" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white&labelColor=0A0A1A&color=013243" />
@@ -88,7 +86,7 @@
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0A0A1A&color=4169E1" />
 </p>
 
-### IoT & Industrial
+###  Learning IoT & Industrial
 <p align="left">
   <img src="https://img.shields.io/badge/IoT-FF6B6B?style=for-the-badge&logo=internet-of-things&logoColor=white&labelColor=0A0A1A&color=FF6B6B" />
   <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white&labelColor=0A0A1A&color=660066" />
