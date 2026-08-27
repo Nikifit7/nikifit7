@@ -123,10 +123,6 @@ About me
 <p>
   <img src="https://img.shields.io/badge/IoT%20Concepts-FF6B6B?style=for-the-badge&logo=internetofthings&logoColor=white&labelColor=1a1a2e" />
   <img src="https://img.shields.io/badge/MQTT%20%7C%20Modbus-660066?style=for-the-badge&logo=mqtt&logoColor=white&labelColor=1a1a2e" />
-  <img src="https://img.shields.io/badge/ESG%20Management-6BCB77?style=for-the-badge&logo=leaf&logoColor=white&labelColor=1a1a2e" />
-  <img src="https://img.shields.io/badge/ISO%2014001-4D96FF?style=for-the-badge&logo=iso&logoColor=white&labelColor=1a1a2e" />
-  <img src="https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white&labelColor=1a1a2e" />
-</p>
 
 </div>
 
