@@ -1,6 +1,6 @@
 <!--
   README.md - Monique Navarro
-  EdTech Specialist | ESG & Sustainability | Ex-Natura TPM Pilot | Remote Agro Operations
+  Tech |  Sustainability | Industry 4.0
 -->
 
 <div align="center">
@@ -59,8 +59,8 @@ About me
 <table border="0" align="center">
   <tr>
     <td width="33%" align="center" style="background: linear-gradient(145deg, #1a1a2e, #16213e); border-radius: 20px; padding: 20px;">
-      <h3 align="center" style="color: #FF6B6B;">🎓 EdTech & Education</h3>
-      <p align="center"><b style="color: #FFD93D;">14 Years of Practice</b></p>
+      <h3 align="center" style="color: #FF6B6B;">🎓 EdTech & Industry 4.0</h3>
+      <p align="center"><b style="color: #FFD93D;">Edtech</b></p>
       <hr style="border: 1px solid #FF6B6B; width: 80%;">
       <ul align="left" style="color: #ffffff;">
         <li>Specialized in designing engaging <b style="color: #FFD93D;">Learning Experiences (LX)</b> and educational technology.</li>
@@ -74,7 +74,7 @@ About me
       <hr style="border: 1px solid #FFD93D; width: 80%;">
       <ul align="left" style="color: #ffffff;">
         <li>Key member of the <b style="color: #FF6B6B;">TPM Pilot Implementation Team at Natura</b>.</li>
-        <li>Proven record of <b style="color: #FFD93D;">breaking operational efficiency records</b> and earning merit distinctions.</li>
+        <li>Proven record of <b style="color: #FFD93D;">breaking operational efficiency records</b> Lean midset</li>
         <li>Hands-on expertise in Lean Manufacturing, 5S, and Continuous Improvement.</li>
       </ul>
     </td>
@@ -119,7 +119,7 @@ About me
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white&labelColor=1a1a2e" />
 </p>
 
-### 🌿 IT/OT Integration, ESG & Smart Systems Basic
+### 🌿 IT/OT Integration,IOT Basics
 <p>
   <img src="https://img.shields.io/badge/IoT%20Concepts-FF6B6B?style=for-the-badge&logo=internetofthings&logoColor=white&labelColor=1a1a2e" />
   <img src="https://img.shields.io/badge/MQTT%20%7C%20Modbus-660066?style=for-the-badge&logo=mqtt&logoColor=white&labelColor=1a1a2e" />
