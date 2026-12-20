@@ -53,7 +53,7 @@ How much of Germany's electricity comes from clean sources, how have electricity
 - **Natura (TPM pilot team):** continuous improvement and production-record results in a high-volume plant
 - **Remote agro-operation (7 years):** waste, logistics, suppliers, legal compliance, and people management
 - **SAP (basics):** hands-on as an operations user, working with maintenance and quality workflows
-- **ISO 14001 / 9001, EHS, hazardous & recyclable waste:** compliance and safety in daily routines
+- **ISO 14001 / 9001, OHSAS 18001(new 45001), hazardous & recyclable waste:** compliance and safety in daily routines
 - **Field data app (low-code):** environmental waste collection with timestamp and GPS coordinates
 
 ---
